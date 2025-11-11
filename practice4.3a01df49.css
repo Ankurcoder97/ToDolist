@@ -1,0 +1,120 @@
+body {
+  background-color: #fff;
+  margin: 0;
+  padding: 0;
+  font-family: Poppins, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  color: #1a1a2f;
+  letter-spacing: 1px;
+  text-shadow: 1px 1px 3px #0000001a;
+  background-color: #4bb9ca;
+  border-radius: 1rem;
+  margin-top: 40px;
+  margin-left: 10px;
+  margin-right: 10px;
+  padding: 1rem;
+  font-size: 2.4rem;
+}
+
+.list {
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  margin-top: 80px;
+  display: flex;
+}
+
+input[type="date"], textarea {
+  background-color: #fafaff;
+  border: 2px solid #c9c9e3;
+  border-radius: 8px;
+  outline: none;
+  width: 230px;
+  padding: 10px 12px;
+  font-size: 15px;
+  transition: all .3s;
+}
+
+textarea {
+  resize: none;
+  height: 90px;
+}
+
+input[type="date"]:focus, textarea:focus {
+  background-color: #fff;
+  border-color: #4a60e0;
+  box-shadow: 0 0 8px #4a60e04d;
+}
+
+button {
+  color: #fff;
+  cursor: pointer;
+  background: linear-gradient(135deg, #4a60e0, #2836b5);
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all .3s;
+  box-shadow: 0 4px 10px #4a60e066;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #5b70f0, #3846c5);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px #4a60e080;
+}
+
+button:active {
+  transform: translateY(0);
+  box-shadow: 0 3px 8px #4a60e066;
+}
+
+table {
+  border-collapse: collapse;
+  border-radius: 12px;
+  width: 70%;
+  margin: 50px auto;
+  overflow: hidden;
+  box-shadow: 0 0 15px #0000001a;
+}
+
+th, td {
+  text-align: center;
+  border: 1.5px solid #d3d3f5;
+  padding: 14px 18px;
+  font-size: 16px;
+}
+
+th {
+  color: #fff;
+  letter-spacing: .5px;
+  background-color: #4a60e0;
+}
+
+tr:nth-child(2n) {
+  background-color: #f4f5ff;
+}
+
+tr:hover {
+  background-color: #e9ebff;
+  transition: all .3s;
+}
+
+td input[type="checkbox"] {
+  accent-color: #4a60e0;
+  cursor: pointer;
+  margin-right: 6px;
+  transform: scale(1.2);
+}
+
+td label {
+  color: #333;
+  margin-right: 12px;
+  font-weight: 500;
+}
+/*# sourceMappingURL=practice4.3a01df49.css.map */
